@@ -11,4 +11,4 @@
 
 首次运行时，Worker 从 PyPI 下载并验证 gallery-dl、yt-dlp 及其依赖。引擎由各自上游发行，适用各自的许可证。[gallery-dl](https://pypi.org/project/gallery-dl/) · [yt-dlp](https://pypi.org/project/yt-dlp/)
 
-免费获取两种架构镜像的对应源码，并核对 [校验清单](https://github.com/Jiang831/x-media-archive-public/releases/download/source-v2.0.0-preview.1/SHA256SUMS.txt)。[下载对应源码](https://github.com/Jiang831/x-media-archive-public/releases/download/source-v2.0.0-preview.1/corresponding-source.zip)
+免费获取两种架构镜像的对应源码，并核对 [校验清单](https://github.com/Jiang831/x-media-archive/releases/download/source-v2.0.0-preview.1/SHA256SUMS.txt)。[下载对应源码](https://github.com/Jiang831/x-media-archive/releases/download/source-v2.0.0-preview.1/corresponding-source.zip)
