@@ -4,7 +4,7 @@
 
 ## 下载和安装
 
-从同一版发行下载 compose.yaml 和 env.example。将 env.example 改名为 .env，填写管理员密码和素材目录，和 compose.yaml 一起放进群晖项目目录。公开 GHCR 镜像支持匿名拉取，适用于 AMD64 和 ARM64。[发行下载](https://github.com/Jiang831/x-media-archive/releases/) · [群晖安装、升级与回退](群晖部署.md)
+从同一版发行下载 compose.yaml 和 env.example。将 env.example 改名为 .env，填写管理员密码和素材目录，和 compose.yaml 一起放进群晖项目目录。公开 GHCR 镜像支持匿名拉取，适用于 AMD64 和 ARM64。[下载 v2.0.0-preview.2](https://github.com/Jiang831/x-media-archive/releases/tag/v2.0.0-preview.2) · [全部版本](https://github.com/Jiang831/x-media-archive/releases) · [群晖安装、升级与回退](群晖部署.md)
 
 从原私有版升级时，保留已有的 .env 和绑定目录，并保存旧版 compose.yaml 供回退。新装设备需要给容器运行用户分配目录读写权限。启动后，Worker 从官方 PyPI 获取归档引擎。
 

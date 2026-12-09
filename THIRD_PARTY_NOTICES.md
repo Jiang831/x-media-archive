@@ -1,14 +1,10 @@
-# 第三方组件及对应源码
+# 第三方声明
 
-适用于 X Media Archive 独立版 v2.0.0-preview.1 的 linux/amd64 和 linux/arm64 镜像。
+随镜像分发的第三方组件适用各自的许可证。本次镜像使用的软件包版本以对应源码发行所附的双架构清单为准。
 
-| 组件 | 发行材料 |
-| --- | --- |
-| Debian 12 和系统包 | 版权及许可证位于容器的 /usr/share/doc 和 /usr/share/common-licenses。源码包含两架构的软件包清单，以及每个版本的 Debian 源码、补丁和构建规则。 |
-| FFmpeg 5.1.9-0+deb12u1 | Debian 构建启用了 GPL 模块。FFmpeg 的许可证和版权位于 /usr/share/doc/ffmpeg/copyright。完整的对应源码及 Debian 构建材料在下方源码包的 debian/source-debian-ffmpeg.tar.gz。 |
-| CPython 3.12.16 和 pip 25.0.1 | Python 许可证位于 /usr/local/lib/python3.12/LICENSE.txt。pip 许可证随发行元数据提供。对应源码在下方源码包的 python 目录。 |
-| Waitress 3.0.2 | 适用 ZPL-2.1，版权及许可证位于 /opt/xma/packages/waitress-3.0.2.dist-info。对应源码在下方源码包的 python 目录。 |
+- Python 官方容器镜像包含 CPython、pip 和 Debian 基础包。CPython 的许可位于 `/usr/local/lib/python3.12/LICENSE.txt`。pip 及其打包依赖的版权与许可随 Python 的发行元数据和 pip 厂商目录交付。
+- Waitress 为 Web 运行依赖，适用 ZPL-2.1。版权与许可文本位于 `/opt/xma/packages/` 下的 Waitress 发行元数据目录。
+- FFmpeg 使用 Debian 二进制包。实际分发版本的版权和许可位于 `/usr/share/doc/ffmpeg/copyright`。其他 Debian 包的版权和许可位于 `/usr/share/doc` 及 `/usr/share/common-licenses`。
+- gallery-dl 和 yt-dlp 是独立进程。镜像首次运行后从官方 PyPI 下载引擎和依赖，装入持久化目录中的独立虚拟环境。
 
-首次运行时，Worker 从 PyPI 下载并验证 gallery-dl、yt-dlp 及其依赖。引擎由各自上游发行，适用各自的许可证。[gallery-dl](https://pypi.org/project/gallery-dl/) · [yt-dlp](https://pypi.org/project/yt-dlp/)
-
-免费获取两种架构镜像的对应源码，并核对 [校验清单](https://github.com/Jiang831/x-media-archive/releases/download/source-v2.0.0-preview.1/SHA256SUMS.txt)。[下载对应源码](https://github.com/Jiang831/x-media-archive/releases/download/source-v2.0.0-preview.1/corresponding-source.zip)
+[第三方对应源码及校验清单](https://github.com/Jiang831/x-media-archive/releases/tag/source-v2.0.0-preview.2)
